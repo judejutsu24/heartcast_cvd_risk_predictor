@@ -1,4 +1,5 @@
 import React from 'react';
+import { BrandMark } from './BrandMark.tsx';
 
 interface HeaderProps {
   hasResult: boolean;
@@ -11,9 +12,10 @@ export const Header: React.FC<HeaderProps> = ({ hasResult, onPrimaryAction }) =>
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-8 px-4 py-3.5 sm:px-6">
         <a
           href="#top"
-          className="text-lg font-bold tracking-tight text-[#1f2b5b] whitespace-nowrap shrink-0"
+          className="inline-flex items-center gap-2.5 text-lg font-bold tracking-tight text-[#1f2b5b] whitespace-nowrap shrink-0"
         >
-          HeartCast
+          <BrandMark className="h-7 w-7 shrink-0" />
+          <span>HeartCast</span>
         </a>
 
         <nav

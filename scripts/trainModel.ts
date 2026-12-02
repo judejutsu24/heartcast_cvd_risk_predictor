@@ -306,7 +306,7 @@ function computeRocAuc(yTrue: number[], yPred: number[]): number {
 }
 
 function main() {
-  const csvPath = path.resolve(process.cwd(), 'public/assets/aistudio/framingham_2c0e57dc.csv');
+  const csvPath = path.resolve(process.cwd(), 'data/framingham.csv');
   const outPath = path.resolve(process.cwd(), 'src/ml/modelArtifact.json');
 
   const { rows, targets } = parseFraminghamCsv(csvPath);
