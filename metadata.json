@@ -1,0 +1,6 @@
+{
+  "name": "HeartCast: CVD Risk Prediction",
+  "description": "10-year cardiovascular disease risk prediction tool trained on the Framingham Heart Study cohort with clinical risk stratification and PDF report export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
